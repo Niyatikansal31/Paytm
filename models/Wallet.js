@@ -1,6 +1,6 @@
 import mongoose from "mongoose"
 import { number } from "zod"
-mongoose.connect("mongodb+srv://niyatikansal:August3108@cluster0.dpkkfjb.mongodb.net/Paytm")
+mongoose.connect(YOUR_MONGODB_URI)
 
 const WalletSchema=new mongoose.Schema({
     userid: {

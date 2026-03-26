@@ -1,5 +1,5 @@
 import mongoose from "mongoose"
-mongoose.connect("mongodb+srv://niyatikansal:August3108@cluster0.dpkkfjb.mongodb.net/Paytm")
+mongoose.connect(YOUR_MONGODB_URI)
 const UserSchema=new mongoose.Schema(
     {
         name: {

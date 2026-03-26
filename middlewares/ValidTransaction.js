@@ -27,13 +27,6 @@ const ValidTransaction=async(req,res,next)=>{
             })
         }
 
-        const senderWallet=await wallet.findOne({userid: senderid});
-        if(senderWallet.balance<amount){
-            return res.status(400).json({
-                msg: "You don't have sufficient balance!"
-            })
-        }
-
         next();
     }catch(err){
         res.status(400).json({

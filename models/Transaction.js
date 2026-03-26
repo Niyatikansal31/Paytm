@@ -1,19 +1,21 @@
 import mongoose  from "mongoose";
 
-mongoose.connect("mongodb+srv://niyatikansal:August3108@cluster0.dpkkfjb.mongodb.net/Paytm");
+mongoose.connect(YOUR_MONGODB_URI);
 const TransactionSchema=new mongoose.Schema({
     senderid: {
        type: String,
        required: true,
-       unique: true 
     },
     recieverid: {
        type: String,
        required: true,
-       unique: true 
     },
     amount: {
         type: Number,
+        required: true
+    },
+    status: {
+        type: String,
         required: true
     }
 },{
